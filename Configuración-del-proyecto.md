@@ -1,7 +1,7 @@
 En esta Wiki se explica la metodología y herramientas de trabajo del equipo 4, grupo 70, Ciclo 3 MisiónTIC 2022 para desarrollar la propuesta **Sistema de Calificaciones Escolar** mediante el stack MEVN:
 
 # Metodología de trabajo
-##Reuniones
+## Reuniones
 El equipo tendrá reuniones de trabajo semanales en la noche adicionales al evento "Daily Scrum" por plataforma Google Meets. Seguimiento con tutor (Scrum Master) diario por Meets y Discord (Servidor MisionTIC G59-G70).
 
 ## Scrum
@@ -9,7 +9,7 @@ Mediante la funcionalidad de las pestañas Issues y Projects de Github se implem
 
 Cada Issue creada será una historia de usuario con etiquetas que corresponden a __"user story"__ y la sección del proyecto a que pertenecen; es decir que el apartado Issues se convierte en el Backlog del proyecto al filtrarse por la etiqueta "user story".
 
-Cada Sprint será un proyecto en el apartado Projects, con plantilla de Kanban Automatizado:
+Cada Sprint será un proyecto en el apartado Projects, con plantilla de Kanban Automatizado:  
 1. La primera columna será donde se ubicarán las historias de usuarios o Issues priorizadas para ese Sprint en particular; es decir, esta columna será el **Sprint Backlog**.
 2. La columna **To do** agregará las tareas que componen cada una de las historias de usuario del Sprint Backlog. Estas tareas serán convertidas en Issues con la etiqueta "task" para diferenciarlas en el Backlog del proyecto de las "user story" (pestaña Issues). Adicionalmente tendrán asociada en su descripción un enlace a la "user story" a la que pertenecen mediante la referenciación del número único del Issue del Backlog asignado automáticamente por Github. Todas estas tareas serán asignadas a un miembro del equipo.
 3. Cuando el miembro del equipo comience a trabajar en la tarea que le fue asignada, deberá ubicar la tarjeta de "task" en la columna In Process
